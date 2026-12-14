@@ -1,6 +1,6 @@
 Data Analyst Internship Portfolio
 
-About Me
+About me
 
 Hello! I am Jayashree Jana, a Computer Science Engineering student interested in Data Analytics.
 
